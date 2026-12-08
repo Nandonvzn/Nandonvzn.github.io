@@ -62,7 +62,7 @@ a:hover{color:var(--cream)}
 
 /* ---------- header ---------- */
 .site-header{
-  position:sticky;top:0;z-index:50;
+  position:relative;z-index:50;
   background:rgba(9,7,4,.94);
   border-bottom:1px solid var(--line);
   backdrop-filter:blur(8px);
@@ -316,7 +316,9 @@ section{padding:96px 0}
 }
 @media (max-width:520px){
   .header-in{justify-content:center;text-align:center}
-  .main-nav{justify-content:center;gap:20px}
+  .site-header .wrap{padding:0 8px}
+  .main-nav{justify-content:center;gap:9px;flex-wrap:nowrap}
+  .main-nav a{font-size:.66rem;letter-spacing:.1em;white-space:nowrap;padding:6px 0}
   .meta-list .k{min-width:110px}
   .contact-box{padding:42px 22px}
 }
